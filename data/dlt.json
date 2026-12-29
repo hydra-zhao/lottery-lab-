@@ -6,26 +6,26 @@
       "primary": {
         "source": "primary",
         "url": "https://raw.githubusercontent.com/gudaoxuri/lottery_history/main/data/dlt.json",
-        "retrieved_at": "2026-12-26T19:18:33.990971+00:00",
-        "sha256": "2b9dc8b87ea7b994bebed8cb9a89d1c2bd9bb70b9895ad125e2e95bf31c12eb2",
-        "count": 291,
-        "latest": "2026-12-23"
+        "retrieved_at": "2026-12-29T00:06:45.967087+00:00",
+        "sha256": "fc471794691967b06a144563ce82839def53ccfadff27b34e2cfddd5acb2626a",
+        "count": 292,
+        "latest": "2026-12-26"
       },
       "backup": {
         "source": "backup",
         "url": "https://raw.githubusercontent.com/Justdoitfor/my-lottery-data/main/data/dlt.json",
-        "retrieved_at": "2026-12-26T19:18:34.207307+00:00",
-        "sha256": "30d569c4e9e1e5ba38b54c434dc3fc20b952dd8200188cc548c7f871ce7e9877",
-        "count": 2966,
-        "latest": "2026-12-26"
+        "retrieved_at": "2026-12-29T00:06:46.080015+00:00",
+        "sha256": "03c945a9979ec6e3d6c1d1cf0308e289024137d11f1a444fcb0650776b64d938",
+        "count": 2967,
+        "latest": "2026-12-28"
       }
     },
-    "retrieved_at": "2026-12-26T19:18:34.229345+00:00",
-    "count": 2966,
-    "latest": "2026-12-26",
+    "retrieved_at": "2026-12-29T00:06:46.101075+00:00",
+    "count": 2967,
+    "latest": "2026-12-28",
     "cross_check": {
       "status": "pass",
-      "matched": 291,
+      "matched": 292,
       "conflicts": 0,
       "examples": []
     },
@@ -44520,6 +44520,21 @@
       "back": [
         4,
         9
+      ]
+    },
+    {
+      "issue": "26149",
+      "date": "2026-12-28",
+      "front": [
+        1,
+        15,
+        18,
+        23,
+        33
+      ],
+      "back": [
+        6,
+        7
       ]
     }
   ]
